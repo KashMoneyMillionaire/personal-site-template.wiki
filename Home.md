@@ -15,4 +15,4 @@ this may not be for you. I'd recommend befriending a code nerd who can help or u
 
 If all that sounds fine, let's get going!
 
-[[Get Started|1. Create an Account]]
+[[Get Started|1. Create a GitHub Account]]
